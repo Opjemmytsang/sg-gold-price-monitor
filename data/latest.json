@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:01:40.198Z",
+  "updatedAt": "2026-12-10T03:01:38.712Z",
   "timezone": "Asia/Singapore",
   "items": [
     {
@@ -17,9 +17,7 @@
         "matchedAttempts": 3,
         "method": "multi-read consensus (rendered)"
       },
-      "checkedAt": "2026-12-10T02:01:40.198Z",
-      "previousPrice": 227,
-      "change": 2
+      "checkedAt": "2026-12-10T03:01:38.712Z"
     },
     {
       "id": "chow-tai-fook-sg-24k-999",
@@ -27,16 +25,18 @@
       "label": "24K / 999",
       "url": "https://www.chowtaifook.com/sg/eshop/jewellery/pure-gold",
       "status": "ok",
-      "price": 232,
+      "price": 234,
       "currency": "SGD",
       "unit": "gram",
-      "rawText": "Today's 999.9 Gold Selling Price S$ 232.0 /g",
+      "rawText": "Today's 999.9 Gold Selling Price S$ 234.0 /g",
       "verification": {
         "attempts": 3,
         "matchedAttempts": 3,
         "method": "multi-read consensus (rendered)"
       },
-      "checkedAt": "2026-12-10T02:01:40.198Z"
+      "checkedAt": "2026-12-10T03:01:38.712Z",
+      "previousPrice": 232,
+      "change": 2
     },
     {
       "id": "lukfook-sg-formula-24k-999",
@@ -53,7 +53,7 @@
         "sourcePrice": 229,
         "adjustment": 0
       },
-      "checkedAt": "2026-12-10T02:01:40.198Z"
+      "checkedAt": "2026-12-10T03:01:38.712Z"
     }
   ]
 }
