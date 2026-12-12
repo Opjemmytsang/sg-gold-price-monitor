@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:31:30.030Z",
+  "updatedAt": "2026-12-12T06:01:40.182Z",
   "timezone": "Asia/Singapore",
   "items": [
     {
@@ -17,7 +17,7 @@
         "matchedAttempts": 3,
         "method": "multi-read consensus (rendered)"
       },
-      "checkedAt": "2026-12-12T05:31:30.030Z"
+      "checkedAt": "2026-12-12T06:01:40.182Z"
     },
     {
       "id": "chow-tai-fook-sg-24k-999",
@@ -34,9 +34,7 @@
         "matchedAttempts": 3,
         "method": "multi-read consensus (rendered)"
       },
-      "checkedAt": "2026-12-12T05:31:30.030Z",
-      "previousPrice": 230,
-      "change": 2
+      "checkedAt": "2026-12-12T06:01:40.182Z"
     },
     {
       "id": "lukfook-sg-formula-24k-999",
@@ -53,7 +51,7 @@
         "sourcePrice": 227,
         "adjustment": 0
       },
-      "checkedAt": "2026-12-12T05:31:30.030Z"
+      "checkedAt": "2026-12-12T06:01:40.182Z"
     }
   ]
 }
