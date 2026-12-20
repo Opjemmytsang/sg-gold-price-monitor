@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:01:40.879Z",
+  "updatedAt": "2026-12-20T20:12:47.487Z",
   "timezone": "Asia/Singapore",
   "items": [
     {
@@ -17,7 +17,7 @@
         "matchedAttempts": 3,
         "method": "multi-read consensus (rendered)"
       },
-      "checkedAt": "2026-12-20T20:01:40.879Z"
+      "checkedAt": "2026-12-20T20:12:47.487Z"
     },
     {
       "id": "chow-tai-fook-sg-24k-999",
@@ -34,9 +34,7 @@
         "matchedAttempts": 3,
         "method": "multi-read consensus (rendered)"
       },
-      "checkedAt": "2026-12-20T20:01:40.879Z",
-      "stale": true,
-      "lastError": "No successful price read. attempt 1: rendered: CTF site-wide 999.9 Gold Selling Price not found. Product prices are ignored. | static: Static fetch failed: HTTP 403 | attempt 2: rendered: CTF site-wide 999.9 Gold Selling Price not found. Product prices are ignored. | static: Static fetch failed: HTTP 403 | attempt 3: rendered: CTF site-wide 999.9 Gold Selling Price not found. Product prices are ignored. | static: Static fetch failed: HTTP 403"
+      "checkedAt": "2026-12-20T20:12:47.487Z"
     },
     {
       "id": "lukfook-sg-formula-24k-999",
@@ -53,7 +51,7 @@
         "sourcePrice": 227,
         "adjustment": 0
       },
-      "checkedAt": "2026-12-20T20:01:40.879Z"
+      "checkedAt": "2026-12-20T20:12:47.487Z"
     }
   ]
 }
